@@ -1,0 +1,6 @@
+{
+  "name": "Money Tracker",
+  "description": "Aplikasi pencatat kiriman uang bulanan lokal dengan target Rp1.500.000 per periode, filter bulan, progress bar, edit/hapus catatan, dan ekspor CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

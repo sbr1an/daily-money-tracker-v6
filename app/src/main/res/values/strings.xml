@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">Money Tracker</string>
+    <string name="app_subtitle">Catatan Kiriman Bulanan</string>
+
+    <!-- Actions -->
+    <string name="action_add_record">Catat Kiriman</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_save_changes">Simpan Perubahan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_edit">Ubah</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_more_options">Opsi lainnya</string>
+    <string name="action_prev_month">Bulan sebelumnya</string>
+    <string name="action_next_month">Bulan berikutnya</string>
+    <string name="action_select_period">Pilih periode bulan</string>
+    <string name="action_export_csv">Ekspor CSV</string>
+    <string name="action_export_period_csv">Ekspor CSV periode ini</string>
+    <string name="action_export_all_csv">Ekspor semua data CSV</string>
+    <string name="action_delete_all_period">Hapus semua di periode ini</string>
+    <string name="action_save_to_device">Simpan ke Perangkat</string>
+    <string name="action_share_csv">Bagikan File CSV</string>
+    <string name="action_today">Hari ini</string>
+    <string name="action_mark_received">Tandai sudah diterima</string>
+    <string name="action_mark_pending">Tandai belum diterima</string>
+    <string name="action_clear_filter">Reset Filter</string>
+
+    <!-- Filters -->
+    <string name="filter_all">Semua</string>
+    <string name="filter_received">Sudah diterima</string>
+    <string name="filter_pending">Belum diterima</string>
+
+    <!-- Summary Card -->
+    <string name="summary_monthly_target">Target Bulanan</string>
+    <string name="summary_received">Sudah Diterima</string>
+    <string name="summary_remaining">Sisa Belum Diterima</string>
+    <string name="summary_recorded_pending">Tercatat Belum Diterima</string>
+    <string name="summary_target_met">Target tercapai!</string>
+    <string name="summary_surplus_prefix">Kelebihan</string>
+    <string name="summary_progress_label">%1$d%% tercapai</string>
+    <string name="summary_entries_count">%1$d catatan</string>
+    <string name="summary_total_recorded">Total Tercatat</string>
+    <string name="summary_cross_period_note">Hanya dihitung untuk periode %1$s</string>
+
+    <!-- Records List -->
+    <string name="records_section_title">Riwayat Kiriman</string>
+    <string name="record_id_format">#TRX-%1$04d</string>
+    <string name="record_date_label">Dicatat %1$s</string>
+    <string name="record_period_badge">Periode %1$s</string>
+    <string name="record_status_received">Sudah diterima</string>
+    <string name="record_status_pending">Belum diterima</string>
+    <string name="record_empty_title">Belum ada kiriman di %1$s</string>
+    <string name="record_empty_subtitle">Mulai catat kiriman masuk untuk memantau progres target Rp1.500.000 bulan ini. Anda bisa menambah lebih dari satu catatan dalam sehari.</string>
+    <string name="record_filter_empty_title">Tidak ada catatan yang cocok</string>
+    <string name="record_filter_empty_subtitle">Ubah filter status untuk melihat catatan lain di periode %1$s.</string>
+    <string name="cd_empty_ledger_illustration">Ilustrasi buku catatan keuangan kosong</string>
+    <string name="cd_edit_record">Ubah catatan kiriman</string>
+    <string name="cd_delete_record">Hapus catatan kiriman</string>
+    <string name="cd_toggle_status">Ubah status penerimaan</string>
+
+    <!-- Form Sheet -->
+    <string name="form_title_add">Catat Kiriman Baru</string>
+    <string name="form_title_edit">Ubah Catatan Kiriman</string>
+    <string name="form_label_amount">Nominal (Rupiah)</string>
+    <string name="form_placeholder_amount">Contoh: 500000</string>
+    <string name="form_label_date">Tanggal Catat</string>
+    <string name="form_label_period">Periode Bulan (YYYY-MM)</string>
+    <string name="form_period_hint">Mengurangi sisa belum diterima khusus periode %1$s, tidak mengubah bulan lain.</string>
+    <string name="form_label_status">Status Penerimaan</string>
+    <string name="form_label_note">Catatan (Opsional)</string>
+    <string name="form_placeholder_note">Misal: Kiriman tahap 1, transfer bank, dll.</string>
+    <string name="form_error_amount_empty">Masukkan nominal Rupiah lebih dari 0.</string>
+    <string name="form_error_amount_too_large">Nominal terlalu besar.</string>
+
+    <!-- Month Picker -->
+    <string name="period_picker_title">Pilih Periode Bulan</string>
+    <string name="period_picker_prev_year">Tahun sebelumnya</string>
+    <string name="period_picker_next_year">Tahun berikutnya</string>
+    <string name="period_picker_saved_months">Periode dengan catatan</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Hapus Catatan?</string>
+    <string name="dialog_delete_message">Catatan %1$s sebesar %2$s pada periode %3$s akan dihapus permanen.</string>
+    <string name="dialog_delete_all_title">Hapus Semua Catatan?</string>
+    <string name="dialog_delete_all_message">Semua %1$d catatan di periode %2$s (%3$s) akan dihapus permanen. Periode bulan lain tidak terpengaruh.</string>
+    <string name="dialog_export_title">Ekspor Data CSV</string>
+    <string name="dialog_export_scope_period">Periode %1$s (%2$d catatan)</string>
+    <string name="dialog_export_scope_all">Semua periode (%1$d catatan)</string>
+    <string name="dialog_export_subtitle">Pilih cara mengekspor file CSV (UTF-8, siap dibuka di Excel atau Google Sheets).</string>
+
+    <!-- Feedback Messages -->
+    <string name="msg_record_added">Kiriman berhasil dicatat ke periode %1$s</string>
+    <string name="msg_record_updated">Catatan berhasil diperbarui</string>
+    <string name="msg_record_deleted">Catatan berhasil dihapus</string>
+    <string name="msg_status_updated">Status diperbarui: %1$s</string>
+    <string name="msg_period_cleared">Semua catatan periode %1$s berhasil dihapus</string>
+    <string name="msg_csv_saved">File CSV berhasil disimpan</string>
+    <string name="msg_csv_save_failed">Gagal menyimpan file CSV</string>
+    <string name="msg_csv_empty">Tidak ada data untuk diekspor</string>
+    <string name="msg_csv_share_chooser">Bagikan file CSV Money Tracker</string>
+    <string name="msg_csv_share_failed">Gagal menyiapkan file CSV untuk dibagikan</string>
+    <string name="msg_db_error">Terjadi kesalahan penyimpanan lokal</string>
+</resources>

@@ -14,9 +14,10 @@ import com.example.ui.viewmodel.MoneyTrackerViewModelFactory
 
 class MainActivity : ComponentActivity() {
   override fun onCreate(savedInstanceState: Bundle?) {
-    super.onCreate(savedInstanceState)
-    enableEdgeToEdge()
-
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        ReminderScheduler.scheduleDaily(this, hour = 20, minute = 0)
+        
     val database = MoneyTrackerDatabase.getInstance(applicationContext)
     val repository = RoomTransferRepository(database.transferDao())
     val factory = MoneyTrackerViewModelFactory(repository)

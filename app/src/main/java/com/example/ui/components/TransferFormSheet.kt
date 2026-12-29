@@ -67,11 +67,11 @@ import com.example.util.RupiahThousandsVisualTransformation
 
 private val quickAmounts =
   listOf(
+    "50rb" to 50_000L,
     "100rb" to 100_000L,
     "250rb" to 250_000L,
     "500rb" to 500_000L,
     "1jt" to 1_000_000L,
-    "1,5jt" to 1_500_000L,
   )
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
